@@ -9,3 +9,5 @@ A1. In Python, lists, tuples, and arrays are data structures used to store colle
 * **Lists** are versatile and suitable for most general-purpose tasks where you need a dynamic, mutable sequence of elements, such as when implementing a stack or queue.
 * **Tuples** are ideal when you want to ensure the data remains constant, such as coordinates, database records, or function arguments that should remain constant. It can also be used as keys in dictionaries.
 * **Arrays** are efficient for numerical operations and large datasets where all elements are of the same type, especially when using libraries like NumPy.
+
+
