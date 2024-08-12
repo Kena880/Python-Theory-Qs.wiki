@@ -191,7 +191,7 @@ In this example, `my_decorator` is a function that takes `say_hello` as its argu
 
 Decorators in Python are a versatile and powerful feature for enhancing and extending the behavior of functions without altering their actual code. They can be used in various scenarios, such as logging, authentication, performance measurement, access control, and caching, making them a valuable tool for writing clean, maintainable, and efficient code.
 
-Q3. Explain lambda, map and filter functions. Give examples and use cases for each.
+## **Q3. Explain lambda, map and filter functions. Give examples and use cases for each.**
 A3. Lambda functions, along with `map` and `filter` functions, are essential components of functional programming in Python. They allow for concise and efficient data manipulation. Let's explore each of these concepts, provide examples, and use an analogy suitable for a 10-year-old.
 
 ### Lambda Functions
