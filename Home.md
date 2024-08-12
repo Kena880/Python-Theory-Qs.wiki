@@ -1,6 +1,6 @@
 # Python Theoritical Questions
 
-**Q1. Explain and Differentiate between Lists, Tuples, and Arrays. Give examples and use cases for each.**
+## **Q1. Explain and Differentiate between Lists, Tuples, and Arrays. Give examples and use cases for each.**
 
 A1. In Python, lists, tuples, and arrays are data structures used to store collections of data. Each has unique characteristics, which makes them suitable for different use cases. 
 
@@ -11,7 +11,7 @@ A1. In Python, lists, tuples, and arrays are data structures used to store colle
 * **Arrays** are efficient for numerical operations and large datasets where all elements are of the same type, especially when using libraries like NumPy.
 
 
-**Q2. Explain Decorators. Give examples and use cases for each.**
+## **Q2. Explain Decorators. Give examples and use cases for each.**
 A2. Decorators in Python are a powerful tool that allows you to modify the behavior of a function or class method. They are a form of metaprogramming and can be used to add functionality to an existing codebase in a clean and maintainable way.
 
 ### What Are Decorators?
