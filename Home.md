@@ -190,3 +190,91 @@ In this example, `my_decorator` is a function that takes `say_hello` as its argu
 ### Summary
 
 Decorators in Python are a versatile and powerful feature for enhancing and extending the behavior of functions without altering their actual code. They can be used in various scenarios, such as logging, authentication, performance measurement, access control, and caching, making them a valuable tool for writing clean, maintainable, and efficient code.
+
+Q3. Explain lambda, map and filter functions. Give examples and use cases for each.
+A3. Lambda functions, along with `map` and `filter` functions, are essential components of functional programming in Python. They allow for concise and efficient data manipulation. Let's explore each of these concepts, provide examples, and use an analogy suitable for a 10-year-old.
+
+### Lambda Functions
+
+**Definition:**  
+Lambda functions are anonymous, short, inline functions defined with the `lambda` keyword. They can take any number of arguments but have only one expression. The expression is evaluated and returned.
+
+**Syntax:**
+```python
+lambda arguments: expression
+```
+
+**Example:**
+
+```python
+# A lambda function to add two numbers
+add = lambda x, y: x + y
+print(add(3, 5))  # Output: 8
+```
+
+**Use Cases:**
+- **Quick Calculations:** Used when you need a simple function for a short period, such as sorting with a custom key.
+- **Inline Functions:** Suitable for places where defining a full function would be overkill.
+
+**Analogy for a 10-year-old:**
+Think of a lambda function as a Post-it note. You quickly write a little math problem or rule on it to use once, and then you can throw it away. It’s like doing a quick calculation in your head without using a calculator or writing down a whole math equation.
+
+### Map Function
+
+**Definition:**  
+The `map` function applies a given function to all items in an iterable (like a list) and returns a map object (which can be converted into a list, set, etc.).
+
+**Syntax:**
+```python
+map(function, iterable)
+```
+
+**Example:**
+
+```python
+# Use map to double each number in a list
+numbers = [1, 2, 3, 4]
+doubled = map(lambda x: x * 2, numbers)
+print(list(doubled))  # Output: [2, 4, 6, 8]
+```
+
+**Use Cases:**
+- **Batch Processing:** Useful for applying the same operation to a collection of items.
+- **Data Transformation:** Ideal for transforming data sets quickly.
+
+**Analogy for a 10-year-old:**
+Imagine you have a conveyor belt full of toy cars, and you have a magical paintbrush (the function) that can paint each car a different color as they go by. The `map` function is like the conveyor belt that automatically applies the brush to each car, transforming them as they pass.
+
+### Filter Function
+
+**Definition:**  
+The `filter` function constructs an iterator from elements of an iterable for which a function returns `True`.
+
+**Syntax:**
+```python
+filter(function, iterable)
+```
+
+**Example:**
+
+```python
+# Use filter to keep only even numbers from a list
+numbers = [1, 2, 3, 4, 5, 6]
+evens = filter(lambda x: x % 2 == 0, numbers)
+print(list(evens))  # Output: [2, 4, 6]
+```
+
+**Use Cases:**
+- **Data Selection:** Used for selecting elements from a collection that meet specific criteria.
+- **Cleaning Data:** Ideal for filtering out unwanted data.
+
+**Analogy for a 10-year-old:**
+Imagine you have a basket of apples and oranges, and you want only the apples. You have a magic sieve (the function) that lets only apples fall through. The `filter` function is like using this sieve to pick out just the apples from the mix.
+
+### Summary
+
+- **Lambda Functions** are like quick, disposable notes for doing simple tasks.
+- **Map Function** is like a conveyor belt that automatically applies a transformation to each item in a list.
+- **Filter Function** is like a sieve that picks out only the items you want from a collection.
+
+These tools help make your code cleaner and more efficient by reducing the need for lengthy loops and allowing for concise data manipulation. They are particularly useful in data processing, transformation, and cleaning tasks.
