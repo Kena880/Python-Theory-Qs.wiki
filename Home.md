@@ -478,12 +478,12 @@ A6. Python handles memory management automatically through a combination of tech
 
 ### 1. Memory Allocation
 
-Memory allocation in Python is managed by the Python memory manager, which handles the allocation of memory for objects and data structures in the language.
+Memory allocation in Python is managed by the **Python memory manager**, which handles the allocation of memory for objects and data structures in the language.
 
 **Types of Memory:**
 
-- **Stack Memory:** Used for static memory allocation, which involves local variables and function calls.
-- **Heap Memory:** Used for dynamic memory allocation. Python objects and data structures are stored in heap memory.
+- **Stack Memory:** Used for **static** memory allocation, which involves local variables or references, global ref and function calls , names.
+- **Heap Memory:** Used for **dynamic** memory allocation. Python objects/values and data structures like list or dict are stored in heap memory.
 
 **Python Objects:**
 - Every variable in Python is an object, and Python dynamically allocates memory for these objects on the heap.
