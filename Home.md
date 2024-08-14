@@ -862,3 +862,55 @@ Similarly, the GIL in Python allows only one thread to execute Python code at a 
 - It simplifies memory management but limits the performance of CPU-bound multi-threaded programs.
 - I/O-bound applications are less affected by the GIL due to the waiting nature of I/O operations.
 - Workarounds include using the `multiprocessing` module or asynchronous programming to leverage multi-core processors effectively.
+
+
+## **Q7. What is a Context Manager in python? Explain with examples and use cases.**
+A7. In any programming language, the usage of resources like file operations or database connections or acquiring and releasing locks is very common. But these resources are limited in supply. Therefore, the main problem lies in making sure to release these resources after usage. If they are not released then it will lead to resource leakage and may cause the system to either slow down or crash. It would be very helpful if users have a mechanism for the automatic setup and teardown of resources. In Python, it can be achieved by the usage of context managers which facilitate the proper handling of resources. 
+
+
+A Context Manager is like the key that helps you open and close the toy box safely. It makes sure that even if you get distracted and forget to lock the box, it will still get locked when you’re done playing.
+
+### For Developers:
+
+A Context Manager in Python is used to manage resources efficiently by defining setup and teardown actions. It is implemented using the `with` statement, which ensures that resources are properly cleaned up after use. Context Managers have two main methods: `__enter__()` and `__exit__()`.
+
+#### Example 1: File Handling
+
+When working with files, you want to ensure that the file is closed after you’re done with it, even if an error occurs. Here’s how you can use a Context Manager for file handling:
+
+```python
+with open('example.txt', 'w') as file:
+    file.write('Hello, World!')
+```
+
+- `open('example.txt', 'w')` opens the file and returns a file object.
+- `__enter__()` is called, allowing you to work with the file.
+- When you exit the `with` block, `__exit__()` is called automatically, closing the file.
+
+#### Example 2: Custom Context Manager
+
+You can create your own Context Manager using a class with `__enter__()` and `__exit__()` methods:
+
+```python
+class MyContextManager:
+    def __enter__(self):
+        print("Entering the context")
+        return self
+    
+    def __exit__(self, exc_type, exc_val, exc_tb):
+        print("Exiting the context")
+
+with MyContextManager() as manager:
+    print("Inside the context")
+```
+
+- `__enter__()` is called when entering the `with` block, setting up resources or performing actions.
+- `__exit__()` is called when exiting the `with` block, cleaning up or handling exceptions.
+
+#### Use Cases
+
+1. **File Operations:** Automatically handle opening and closing files.
+2. **Database Connections:** Manage connections and ensure they are closed after operations.
+3. **Locking Resources:** Ensure that locks are released after critical sections.
+
+Context Managers simplify resource management and make code more reliable by reducing the chances of errors related to resource handling.
