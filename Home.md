@@ -864,8 +864,8 @@ Similarly, the GIL in Python allows only one thread to execute Python code at a 
 - Workarounds include using the `multiprocessing` module or asynchronous programming to leverage multi-core processors effectively.
 
 
-## **Q7. What is a Context Manager in python? Explain with examples and use cases.**
-A7. In any programming language, the usage of resources like file operations or database connections or acquiring and releasing locks is very common. But these resources are limited in supply. Therefore, the main problem lies in making sure to release these resources after usage. If they are not released then it will lead to resource leakage and may cause the system to either slow down or crash. It would be very helpful if users have a mechanism for the automatic setup and teardown of resources. In Python, it can be achieved by the usage of context managers which facilitate the proper handling of resources. 
+## **Q8. What is a Context Manager in python? Explain with examples and use cases.**
+A8. In any programming language, the usage of resources like file operations or database connections or acquiring and releasing locks is very common. But these resources are limited in supply. Therefore, the main problem lies in making sure to release these resources after usage. If they are not released then it will lead to resource leakage and may cause the system to either slow down or crash. It would be very helpful if users have a mechanism for the automatic setup and teardown of resources. In Python, it can be achieved by the usage of context managers which facilitate the proper handling of resources. 
 
 
 A Context Manager is like the key that helps you open and close the toy box safely. It makes sure that even if you get distracted and forget to lock the box, it will still get locked when you’re done playing.
